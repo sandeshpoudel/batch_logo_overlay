@@ -106,6 +106,5 @@ This project is licensed under the MIT License — free to use and modify.
 ---
 
 ⚡ I kept it **beginner-friendly and practical**, so anyone on GitHub can just copy-paste and run.  
-
-Do you also want me to include **example before/after images** section in README (so users can see sample results on GitHub)?
+also you can see my working folder i have added the screenshot of that and also one sample in the output folder.
 ```
